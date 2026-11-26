@@ -1,0 +1,67 @@
+{
+  "name": "stablify",
+  "version": "1.0.1",
+  "description": "Deterministic JSON.stringify with sorted keys. Drop-in replacement for fast-json-stable-stringify (same output), plus space, replacer, BigInt and clear cycle handling. Zero dependencies.",
+  "keywords": [
+    "json",
+    "stringify",
+    "stable",
+    "deterministic",
+    "canonical",
+    "sorted-keys",
+    "sort-keys",
+    "json-stable-stringify",
+    "fast-json-stable-stringify",
+    "serialize",
+    "cache-key",
+    "hash"
+  ],
+  "license": "MIT",
+  "author": "ckgiri",
+  "homepage": "https://github.com/ckgiri/stablify#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/stablify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/stablify/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "fast-json-stable-stringify": "^2.1.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
