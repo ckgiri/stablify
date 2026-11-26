@@ -1,6 +1,6 @@
 {
   "name": "stablify",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Deterministic JSON.stringify with sorted keys. Drop-in replacement for fast-json-stable-stringify (same output), plus space, replacer, BigInt and clear cycle handling. Zero dependencies.",
   "keywords": [
     "json",
